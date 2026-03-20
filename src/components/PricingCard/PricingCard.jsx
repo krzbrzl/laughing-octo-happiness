@@ -11,15 +11,15 @@ function PricingCard({ title, priceAmount, pricePeriod, includesText, features, 
                     {title}
                 </h3>
 
-                <p className="text-xl text-text-muted inline-flex items-baseline">
-                    <span className="text-[22px] font-normal text-text-muted">{priceAmount}</span>
+                <p className="text-xl text-text-primary inline-flex items-baseline">
+                    <span className="text-[22px] font-normal text-text-primary">{priceAmount}</span>
                     {pricePeriod != null && (
-                        <span className="text-sm text-text-muted">{pricePeriod}</span>
+                        <span className="text-sm text-text-primary">{pricePeriod}</span>
                     )}
                 </p>
 
                 <div className="mb-8">
-                    <p className="text-base text-text-muted my-4">{includesText}</p>
+                    <p className="text-base text-text-primary my-4">{includesText}</p>
                     <ul className="list-none p-0">
                         {features.map((feature, i) => (
                             <li key={i} className="flex items-center mb-2 text-base text-text-primary">
